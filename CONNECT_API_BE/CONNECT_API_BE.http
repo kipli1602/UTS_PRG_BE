@@ -1,0 +1,6 @@
+@CONNECT_API_BE_HostAddress = http://localhost:5237
+
+GET {{CONNECT_API_BE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

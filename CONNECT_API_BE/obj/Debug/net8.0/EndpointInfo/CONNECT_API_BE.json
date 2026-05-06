@@ -1,0 +1,188 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "CONNECT_API_BE",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Laporan": {
+      "get": {
+        "tags": [
+          "Laporan"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Laporan"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Laporan"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Laporan"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Laporan"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateLaporanDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateLaporanDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateLaporanDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Laporan/{id}": {
+      "get": {
+        "tags": [
+          "Laporan"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Laporan"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Laporan"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Laporan"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CreateLaporanDto": {
+        "required": [
+          "deskripsi",
+          "idKereta",
+          "kategoriKendala",
+          "namaPelapor"
+        ],
+        "type": "object",
+        "properties": {
+          "namaPelapor": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string"
+          },
+          "idKereta": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "kategoriKendala": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "deskripsi": {
+            "maxLength": 500,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Laporan": {
+        "required": [
+          "deskripsi",
+          "idKereta",
+          "kategoriKendala",
+          "namaPelapor"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "namaPelapor": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string"
+          },
+          "idKereta": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "kategoriKendala": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string"
+          },
+          "deskripsi": {
+            "maxLength": 500,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
