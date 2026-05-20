@@ -1,4 +1,5 @@
-using LaporanAPI.Data;
+using FindItAPI.Data;
+
 using Microsoft.Data.SqlClient;
 using System.Data;
 
@@ -8,7 +9,8 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-builder.Services.AddSingleton<DatabaseContext>();
+
+builder.Services.AddSingleton<FindItAPI.Data.DatabaseContext>();
 builder.Services.AddScoped<IDbConnection>(sp =>
     new SqlConnection(builder.Configuration.GetConnectionString("DefaultConnection")));
 

@@ -3,32 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\models\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\models\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\controllers\\laporancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\controllers\\laporancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\models\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\models\\laporan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\connect_api_be.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\connect_api_be.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\dtos\\createlaporandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\dtos\\createlaporandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\connect_api_be.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\connect_api_be.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\connect_api_be.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\connect_api_be.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|c:\\users\\tuf\\desktop\\perkuliahan\\semester 4\\mobile\\connect_api_be\\connect_api_be\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8FF6EA2B-1EEA-5EC5-BB26-4E779BCF02D3}|CONNECT_API_BE\\CONNECT_API_BE.csproj|solutionrelative:connect_api_be\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +58,24 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Program.cs",
+              "RelativeDocumentMoniker": "CONNECT_API_BE\\Program.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Program.cs",
+              "RelativeToolTip": "CONNECT_API_BE\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T11:56:31.446Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -56,7 +85,7 @@
               "RelativeDocumentMoniker": "CONNECT_API_BE\\Controllers\\LaporanController.cs",
               "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Controllers\\LaporanController.cs",
               "RelativeToolTip": "CONNECT_API_BE\\Controllers\\LaporanController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAAABsAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-05T11:58:30.946Z",
               "EditorCaption": ""
@@ -64,80 +93,115 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Program.cs",
-              "RelativeDocumentMoniker": "CONNECT_API_BE\\Program.cs",
-              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Program.cs",
-              "RelativeToolTip": "CONNECT_API_BE\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T11:56:31.446Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "CONNECT_API_BE\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Properties\\launchSettings.json",
-              "RelativeToolTip": "CONNECT_API_BE\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-05T13:55:25.232Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "Laporan.cs",
               "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Models\\Laporan.cs",
               "RelativeDocumentMoniker": "CONNECT_API_BE\\Models\\Laporan.cs",
               "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Models\\Laporan.cs",
               "RelativeToolTip": "CONNECT_API_BE\\Models\\Laporan.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-05T11:58:06.621Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\appsettings.json",
-              "RelativeDocumentMoniker": "CONNECT_API_BE\\appsettings.json",
-              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\appsettings.json",
-              "RelativeToolTip": "CONNECT_API_BE\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-05T11:57:03.038Z",
+              "DocumentIndex": 8,
+              "Title": "CONNECT_API_BE",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\CONNECT_API_BE.csproj",
+              "RelativeDocumentMoniker": "CONNECT_API_BE\\CONNECT_API_BE.csproj",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\CONNECT_API_BE.csproj",
+              "RelativeToolTip": "CONNECT_API_BE\\CONNECT_API_BE.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-20T06:43:01.759Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
+              "Title": "CreateLaporanDto.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\DTOs\\CreateLaporanDto.cs",
+              "RelativeDocumentMoniker": "CONNECT_API_BE\\DTOs\\CreateLaporanDto.cs",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\DTOs\\CreateLaporanDto.cs",
+              "RelativeToolTip": "CONNECT_API_BE\\DTOs\\CreateLaporanDto.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:36:31.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CONNECT_API_BE\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CONNECT_API_BE\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T13:55:25.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "DatabaseContext.cs",
               "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Data\\DatabaseContext.cs",
               "RelativeDocumentMoniker": "CONNECT_API_BE\\Data\\DatabaseContext.cs",
               "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\Data\\DatabaseContext.cs",
               "RelativeToolTip": "CONNECT_API_BE\\Data\\DatabaseContext.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAqwBQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAUwLsAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-06T06:54:44.993Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "CONNECT_API_BE.csproj",
               "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\CONNECT_API_BE.csproj",
               "RelativeDocumentMoniker": "CONNECT_API_BE\\CONNECT_API_BE.csproj",
               "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\CONNECT_API_BE.csproj",
               "RelativeToolTip": "CONNECT_API_BE\\CONNECT_API_BE.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-05-05T11:57:29.517Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\appsettings.json",
+              "RelativeDocumentMoniker": "CONNECT_API_BE\\appsettings.json",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\appsettings.json",
+              "RelativeToolTip": "CONNECT_API_BE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T11:57:03.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CONNECT_API_BE.http",
+              "DocumentMoniker": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\CONNECT_API_BE.http",
+              "RelativeDocumentMoniker": "CONNECT_API_BE\\CONNECT_API_BE.http",
+              "ToolTip": "C:\\Users\\TUF\\Desktop\\PERKULIAHAN\\SEMESTER 4\\MOBILE\\CONNECT_API_BE\\CONNECT_API_BE\\CONNECT_API_BE.http",
+              "RelativeToolTip": "CONNECT_API_BE\\CONNECT_API_BE.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-20T06:42:57.383Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

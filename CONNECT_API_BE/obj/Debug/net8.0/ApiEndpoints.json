@@ -1,6 +1,6 @@
 [
   {
-    "ContainingType": "LaporanAPI.Controllers.LaporanController",
+    "ContainingType": "FindItAPI.Controllers.LaporanController",
     "Method": "GetAll",
     "RelativePath": "api/Laporan",
     "HttpMethod": "GET",
@@ -9,7 +9,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[LaporanAPI.Models.Laporan, CONNECT_API_BE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[FindItAPI.Models.Laporan, CONNECT_API_BE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "ContainingType": "LaporanAPI.Controllers.LaporanController",
+    "ContainingType": "FindItAPI.Controllers.LaporanController",
     "Method": "Create",
     "RelativePath": "api/Laporan",
     "HttpMethod": "POST",
@@ -29,14 +29,14 @@
     "Parameters": [
       {
         "Name": "dto",
-        "Type": "LaporanAPI.DTOs.CreateLaporanDto",
+        "Type": "FindItAPI.DTOs.CreateLaporanDto",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "LaporanAPI.Controllers.LaporanController",
+    "ContainingType": "FindItAPI.Controllers.LaporanController",
     "Method": "GetById",
     "RelativePath": "api/Laporan/{id}",
     "HttpMethod": "GET",
@@ -51,7 +51,33 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "LaporanAPI.Models.Laporan",
+        "Type": "FindItAPI.Models.Laporan",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "FindItAPI.Controllers.LaporanController",
+    "Method": "Search",
+    "RelativePath": "api/Laporan/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "keyword",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[FindItAPI.Models.Laporan, CONNECT_API_BE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",

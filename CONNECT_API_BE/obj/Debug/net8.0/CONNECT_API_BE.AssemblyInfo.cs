@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CONNECT_API_BE")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3b79f5a06822e4c09de870c79ccdfefa2d354db2")]
 [assembly: System.Reflection.AssemblyProductAttribute("CONNECT_API_BE")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CONNECT_API_BE")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

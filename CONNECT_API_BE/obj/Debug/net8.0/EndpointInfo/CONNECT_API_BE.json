@@ -111,6 +111,53 @@
           }
         }
       }
+    },
+    "/api/Laporan/search": {
+      "get": {
+        "tags": [
+          "Laporan"
+        ],
+        "parameters": [
+          {
+            "name": "keyword",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Laporan"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Laporan"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Laporan"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -118,9 +165,11 @@
       "CreateLaporanDto": {
         "required": [
           "deskripsi",
-          "idKereta",
-          "kategoriKendala",
-          "namaPelapor"
+          "kategoriBarang",
+          "lokasi",
+          "namaBarang",
+          "namaPelapor",
+          "status"
         ],
         "type": "object",
         "properties": {
@@ -129,20 +178,33 @@
             "minLength": 1,
             "type": "string"
           },
-          "idKereta": {
+          "namaBarang": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "kategoriBarang": {
             "maxLength": 50,
             "minLength": 1,
             "type": "string"
           },
-          "kategoriKendala": {
-            "maxLength": 50,
+          "lokasi": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "status": {
             "minLength": 1,
             "type": "string"
           },
           "deskripsi": {
             "maxLength": 500,
-            "minLength": 1,
+            "minLength": 20,
             "type": "string"
+          },
+          "fotoBase64": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -150,9 +212,11 @@
       "Laporan": {
         "required": [
           "deskripsi",
-          "idKereta",
-          "kategoriKendala",
-          "namaPelapor"
+          "kategoriBarang",
+          "lokasi",
+          "namaBarang",
+          "namaPelapor",
+          "status"
         ],
         "type": "object",
         "properties": {
@@ -165,20 +229,38 @@
             "minLength": 1,
             "type": "string"
           },
-          "idKereta": {
+          "namaBarang": {
+            "maxLength": 100,
+            "minLength": 3,
+            "type": "string"
+          },
+          "kategoriBarang": {
             "maxLength": 50,
             "minLength": 1,
             "type": "string"
           },
-          "kategoriKendala": {
-            "maxLength": 50,
+          "lokasi": {
+            "maxLength": 200,
             "minLength": 1,
+            "type": "string"
+          },
+          "status": {
+            "minLength": 1,
+            "pattern": "^(Hilang|Ditemukan)$",
             "type": "string"
           },
           "deskripsi": {
             "maxLength": 500,
-            "minLength": 1,
+            "minLength": 20,
             "type": "string"
+          },
+          "fotoBase64": {
+            "type": "string",
+            "nullable": true
+          },
+          "tanggalLaporan": {
+            "type": "string",
+            "format": "date-time"
           }
         },
         "additionalProperties": false
